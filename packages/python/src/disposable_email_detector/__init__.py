@@ -25,4 +25,4 @@ __all__ = [
     "FORWARDING_ALIAS_DOMAINS",
 ]
 
-__version__ = "0.1.0"
+__version__ = "0.1.3"

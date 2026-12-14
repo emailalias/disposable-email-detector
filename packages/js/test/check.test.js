@@ -12,6 +12,8 @@ test("forwarding alias is not flagged as disposable", () => {
   assert.equal(isDisposable("user@emailalias.io"), false);
   assert.equal(isForwardingAlias("user@emailalias.io"), true);
   assert.equal(forwardingAliasProvider("user@emailalias.io"), "EmailAlias.io");
+  assert.equal(isDisposable("user@email91.com"), false);
+  assert.equal(forwardingAliasProvider("user@email91.com"), "EmailAlias.io");
 });
 
 test("SimpleLogin alias is recognised", () => {

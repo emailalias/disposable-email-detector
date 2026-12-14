@@ -6,7 +6,8 @@
   },
   "providers": {
     "EmailAlias.io": [
-      "emailalias.io"
+      "emailalias.io",
+      "email91.com"
     ],
     "SimpleLogin (Proton)": [
       "simplelogin.com",

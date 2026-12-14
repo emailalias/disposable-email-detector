@@ -14,6 +14,8 @@ def test_forwarding_alias_not_disposable():
     assert is_disposable("user@emailalias.io") is False
     assert is_forwarding_alias("user@emailalias.io") is True
     assert forwarding_alias_provider("user@emailalias.io") == "EmailAlias.io"
+    assert is_disposable("user@email91.com") is False
+    assert forwarding_alias_provider("user@email91.com") == "EmailAlias.io"
 
 
 def test_simplelogin_alias_recognised():
